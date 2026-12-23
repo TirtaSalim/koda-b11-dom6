@@ -1,0 +1,24 @@
+.password-box {
+  position: relative;       
+  width: 260px;
+}
+
+#password {
+  width: 100%;              
+  padding: 10px 12px;  
+  border: 2px solid black;
+  border-radius: 6px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+#toggle-btn {
+  position: absolute;        
+  right: 8px;                
+  top: 50%;                 
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
